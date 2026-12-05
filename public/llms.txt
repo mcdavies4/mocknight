@@ -1,0 +1,19 @@
+# Mock Night
+
+> Mock Night is exam practice on Telegram and the web: past-question drills, timed mocks and study tools for JAMB, WAEC, Life in the UK, NMC CBT, Fire Marshal, NCLEX, PLAB 1, Digital SAT and more.
+
+## Pages
+
+- [Home](https://mocknight.online/): start a practice session
+- [Exams](https://mocknight.online/exams): all the exams covered
+- [JAMB and mock practice](https://mocknight.online/mock)
+- [Digital SAT](https://mocknight.online/digital-sat)
+- [NCLEX](https://mocknight.online/nclex)
+- [NMC CBT](https://mocknight.online/nmc-cbt)
+- [Fire Marshal](https://mocknight.online/fire-marshal)
+- [Project Management](https://mocknight.online/project-management)
+- [Ethiopia Grade 12](https://mocknight.online/ethiopia)
+- [PLAB 1](https://mocknight.online/plab)
+- [Technology](https://mocknight.online/technology)
+- [Sources](https://mocknight.online/sources): where the questions come from
+- [Blog](https://mocknight.online/blog)
