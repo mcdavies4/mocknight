@@ -18,6 +18,339 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: "dmv-permit-test-practice-questions",
+    title: "DMV permit test 2026: 20 practice questions with answers explained",
+    description: "Free DMV permit test practice for 2026: 20 real-style questions on road signs, signals, right-of-way and safe driving, each with the answer and a one-line explanation.",
+    date: "2026-12-16",
+    exam: "DMVFL",
+    examHref: "/exam/DMVFL",
+    tag: "\ud83d\ude97 Driving (USA)",
+    readMins: 7,
+    body: `Want to know if you're ready for your **DMV permit test** (the written knowledge test)? Try these **20 practice questions**. They cover the topics every state tests: road signs, traffic signals, right-of-way, pavement markings and safe driving. Give each one your own answer before you read ours.
+
+Most states need about **70–80%** to pass, so aim for **16 out of 20** or better.
+
+## 20 DMV practice questions
+
+**1. A 'Wrong Way' sign means you are…**
+
+- A) driving against traffic
+- B) driving near a school
+- C) driving on a toll road
+- D) driving in a bus lane
+
+Answer: **A) driving against traffic**. Pull over safely and turn around.
+
+**2. Shared-lane markings (a bicycle with two chevrons) show that…**
+
+- A) bicycles are banned here
+- B) bikes and cars share the lane
+- C) the lane is for buses only
+- D) the lane is a turning lane
+
+Answer: **B) bikes and cars share the lane**. Give bicyclists room.
+
+**3. When a large truck ahead is turning right, you should…**
+
+- A) tailgate it closely
+- B) honk to hurry it
+- C) stay back and wait
+- D) pass it on the right
+
+Answer: **C) stay back and wait**. Trucks often swing wide left before turning right.
+
+**4. The only thing that sobers up a drinker is…**
+
+- A) coffee
+- B) a cold shower
+- C) fresh air
+- D) time
+
+Answer: **D) time**. The body removes alcohol at a fixed rate.
+
+**5. Before backing up, you should…**
+
+- A) turn and look behind you
+- B) rely on mirrors only
+- C) open the driver's door
+- D) honk and reverse fast
+
+Answer: **A) turn and look behind you**. Small children and objects are easy to miss.
+
+**6. After a crash with injuries, you must…**
+
+- A) report it the next day
+- B) stop, help and report it
+- C) move the injured first
+- D) drive away quickly
+
+Answer: **B) stop, help and report it**. Call 911 and stay at the scene.
+
+**7. A 'Yield' sign tells you to…**
+
+- A) honk before you enter
+- B) speed up to merge in
+- C) give way, stopping if needed
+- D) always stop completely
+
+Answer: **C) give way, stopping if needed**. Let traffic with the right-of-way go first.
+
+**8. A diamond symbol painted on a lane marks…**
+
+- A) a school zone ahead
+- B) a pedestrian crossing
+- C) a railroad crossing ahead
+- D) a reserved lane, such as HOV
+
+Answer: **D) a reserved lane, such as HOV**. Check the signs for who may use it.
+
+**9. You should avoid driving through moving water because…**
+
+- A) 6 inches can sweep a car away
+- B) it cleans the tires
+- C) it improves your braking
+- D) it is always illegal
+
+Answer: **A) 6 inches can sweep a car away**. About a foot of moving water can float many vehicles.
+
+**10. A flashing red traffic light means…**
+
+- A) yield only to pedestrians
+- B) stop, then go when it is safe
+- C) the light is broken; ignore it
+- D) slow down and proceed
+
+Answer: **B) stop, then go when it is safe**. Treat it like a stop sign.
+
+**11. A green arrow signal means…**
+
+- A) you must yield to oncoming traffic
+- B) stop and wait for a green light
+- C) turn that way; oncoming traffic is stopped
+- D) the lane is closed to traffic
+
+Answer: **C) turn that way; oncoming traffic is stopped**. It is a protected turn.
+
+**12. A blue sign usually shows…**
+
+- A) a school zone
+- B) a hazard ahead
+- C) a speed limit
+- D) motorist services
+
+Answer: **D) motorist services**. Brown signs point to parks and recreation.
+
+**13. If you're in a roundabout and an emergency vehicle approaches, you should…**
+
+- A) exit, then pull over
+- B) speed up around it
+- C) reverse back out
+- D) stop inside the circle
+
+Answer: **A) exit, then pull over**. Don't stop inside the roundabout.
+
+**14. If your car breaks down on the highway, you should…**
+
+- A) stop in the lane and wait inside
+- B) pull off and turn on hazard lights
+- C) walk across the freeway for help
+- D) leave all the lights switched off
+
+Answer: **B) pull off and turn on hazard lights**. Stay out of traffic lanes.
+
+**15. Implied consent means that by driving you have agreed to…**
+
+- A) give up your license
+- B) any search of your car
+- C) alcohol and drug testing
+- D) pay all road tolls
+
+Answer: **C) alcohol and drug testing**. Refusing usually leads to license suspension.
+
+**16. A yellow diamond-shaped sign is a…**
+
+- A) guide sign
+- B) construction detour only
+- C) regulatory sign
+- D) warning sign
+
+Answer: **D) warning sign**. It warns of a hazard or change ahead.
+
+**17. If your wheels drop off the edge of the pavement, you should…**
+
+- A) slow down, then steer back gently
+- B) speed up to climb back on
+- C) jerk the wheel back at once
+- D) brake as hard as you can
+
+Answer: **A) slow down, then steer back gently**. A sharp turn can flip the car.
+
+**18. At 65 mph you travel about 95 feet per second. How far do you travel during a 3-second following gap?**
+
+- A) About 195 feet
+- B) About 286 feet
+- C) About 95 feet
+- D) About 572 feet
+
+Answer: **B) About 286 feet**. 95 ft/s × 3 s ≈ 286 feet.
+
+**19. If you feel drowsy while driving, the best thing to do is…**
+
+- A) turn up the radio
+- B) open the window and keep going
+- C) pull over somewhere safe and rest
+- D) drive faster to get home sooner
+
+Answer: **C) pull over somewhere safe and rest**. Fatigue slows reactions like alcohol does.
+
+**20. The Basic Speed Law means you must never drive…**
+
+- A) above 25 mph in any area
+- B) in the far left lane
+- C) below the posted speed limit
+- D) faster than conditions allow
+
+Answer: **D) faster than conditions allow**. Even below the limit can be too fast in bad weather.
+
+## How did you do?
+
+- **18–20:** You're close to ready. Take a full timed test for your state next
+- **14–17:** Good base. Go over signs and right-of-way again, as they cause the most mistakes
+- **Under 14:** Read your state's driver handbook section by section, then practise again
+
+Rules vary between states (speed limits, phone laws, teen restrictions), so always study **your own state's** handbook as well.
+
+## Practise your state's test free
+
+Mock Night has full timed permit tests with each state's real format and pass mark, and an explanation for every answer. Pick your state:
+
+- [California](/exam/DMVCA)
+- [Texas](/exam/DMVTX)
+- [Florida](/exam/DMVFL)
+- [New York](/exam/DMVNY)
+- [Georgia](/exam/DMVGA)
+- [Virginia](/exam/DMVVA)
+- [North Carolina](/exam/DMVNC)
+- [Ohio](/exam/DMVOH)
+- [Illinois](/exam/DMVIL)
+- [Pennsylvania](/exam/DMVPA)
+
+We also post a new practice video every week on the **Mock Night** YouTube channel, including a 50-question DMV practice test.`,
+    faq: [
+      ["How many questions are on the DMV permit test?", "It depends on the state. For example, New York has 20 questions, Pennsylvania 18, Florida 50 and California 36 for adults. Check your state's driver handbook or DMV website."],
+      ["What score do I need to pass the DMV permit test?", "Most states need about 70\u201380%. For example, Texas needs 70%, Ohio 75%, and Florida 40 out of 50 (80%)."],
+      ["Are these the real DMV test questions?", "No. They are original practice questions written to match the topics in state driver handbooks. The real questions come from your state's handbook, so study that too."],
+    ],
+  },
+  {
+    slug: "dmv-road-signs-shapes-colors",
+    title: "DMV road signs explained: what every shape and color means",
+    description: "Learn road signs for the DMV permit test fast: what octagon, triangle, diamond, pentagon and round signs mean, and what red, yellow, orange, green, blue and brown signs tell you.",
+    date: "2026-12-16",
+    exam: "DMVTX",
+    examHref: "/exam/DMVTX",
+    tag: "\ud83d\ude97 Driving (USA)",
+    readMins: 6,
+    body: `Road signs are on every state's **DMV permit test**, and in some states (like Virginia, Georgia and Illinois) they have their own section. The good news: US signs follow a simple system. Once you know what each **shape** and **color** means, you can work out signs you've never seen.
+
+## Sign shapes
+
+- **Octagon (8 sides):** **Stop.** Only stop signs use this shape. Come to a full stop at the stop line, crosswalk or intersection
+- **Downward triangle:** **Yield.** Slow down and give the right-of-way, stopping if you need to
+- **Diamond:** **Warning.** A hazard or change ahead, such as a curve, merge or slippery road
+- **Pentagon (5 sides):** **School zone or school crossing.** Watch for children
+- **Round:** **Railroad crossing ahead** (a yellow circle with an X and two R's)
+- **Pennant (sideways triangle):** **No passing zone**, on the left side of the road
+- **Rectangle:** **Regulatory or guide information**, such as speed limits and directions
+- **Crossbuck (X shape):** **Railroad crossing.** Treat it like a yield sign
+
+## Sign colors
+
+- **Red:** **Stop, yield or not allowed** (Stop, Yield, Do Not Enter, Wrong Way)
+- **Yellow:** **General warning** (curves, merges, intersections ahead)
+- **Fluorescent yellow-green:** **Pedestrian, bicycle and school warnings**
+- **Orange:** **Work zones.** Fines are often higher here
+- **White:** **Regulatory** (speed limits, one way, lane use)
+- **Green:** **Directions and distances**
+- **Blue:** **Motorist services** (gas, food, lodging, hospitals)
+- **Brown:** **Parks, recreation and points of interest**
+
+## Signs people often get wrong
+
+- **Wrong Way** (red and white) means you're driving against traffic. Pull over safely and turn around
+- **Do Not Enter** (white with a red circle and band) is usually on one-way streets and freeway exit ramps
+- **An orange triangle with red edges** marks a **slow-moving vehicle**, such as farm equipment
+- **A red X over a lane** means don't use that lane. A yellow X means the lane is about to close
+- **A diamond painted on a lane** marks a reserved lane, such as an **HOV** (carpool) lane
+
+## Signals and markings too
+
+- **Flashing red light:** treat it like a stop sign
+- **Flashing yellow light:** slow down and go carefully
+- **Steady yellow light:** red is next, so stop if you safely can
+- **Two solid yellow lines:** no passing in either direction
+- **White lines** separate lanes going the **same** way; **yellow lines** separate traffic going **opposite** ways
+
+## Practise road signs for your state
+
+Mock Night has sign drills and full timed permit tests with every answer explained:
+
+- [California](/exam/DMVCA)
+- [Texas](/exam/DMVTX)
+- [Florida](/exam/DMVFL)
+- [New York](/exam/DMVNY)
+- [Georgia](/exam/DMVGA)
+- [Virginia](/exam/DMVVA)
+- [North Carolina](/exam/DMVNC)
+- [Ohio](/exam/DMVOH)
+- [Illinois](/exam/DMVIL)
+- [Pennsylvania](/exam/DMVPA)`,
+    faq: [
+      ["What shape is a stop sign?", "An octagon (8 sides). Only stop signs use this shape."],
+      ["What does a yellow diamond sign mean?", "It's a warning sign: there's a hazard or a change in the road ahead, such as a curve or a merge."],
+      ["What does an orange sign mean?", "Orange signs are for work zones. Slow down, watch for workers, and be aware that fines are often higher."],
+    ],
+  },
+  {
+    slug: "dmv-permit-test-passing-score-by-state",
+    title: "DMV permit test passing score by state (2026): how many questions and how many to pass",
+    description: "How many questions are on the DMV permit test, and how many do you need right? Pass marks for California, Texas, Florida, New York, Georgia, Virginia, North Carolina, Ohio, Illinois and Pennsylvania.",
+    date: "2026-12-16",
+    exam: "DMVNY",
+    examHref: "/exam/DMVNY",
+    tag: "\ud83d\ude97 Driving (USA)",
+    readMins: 5,
+    body: `Every state runs its own **DMV permit test** (also called the written or knowledge test), so the number of questions and the pass mark differ. Here's what you need in 10 of the biggest states. Rules can change, so always confirm on your state's official DMV website before your test.
+
+## Passing scores by state
+
+- **California:** under-18s get **46 questions** and need **38 correct**; adults get **36 questions** and need **30 correct** (about 83%). [Practise California](/exam/DMVCA)
+- **Texas:** you need **70%** to pass. [Practise Texas](/exam/DMVTX)
+- **Florida:** the Class E knowledge exam has **50 questions** and you need **40 correct** (80%). [Practise Florida](/exam/DMVFL)
+- **New York:** **20 questions**, you need **14 correct**, including at least **2 of the 4** road sign questions. [Practise New York](/exam/DMVNY)
+- **Georgia:** **20 road sign** and **20 rules** questions, and you need **15 correct in each part**. [Practise Georgia](/exam/DMVGA)
+- **Virginia:** part one is **10 sign questions**, and you must get **all 10 right**; part two needs **80%**. [Practise Virginia](/exam/DMVVA)
+- **North Carolina:** a **25-question** knowledge test where you need **20 correct**, plus a separate signs test. [Practise North Carolina](/exam/DMVNC)
+- **Ohio:** the TIPIC test has **40 questions** and you need **75%**. [Practise Ohio](/exam/DMVOH)
+- **Illinois:** **35 questions** (15 signs and 20 laws), and you need **28 correct**. [Practise Illinois](/exam/DMVIL)
+- **Pennsylvania:** **18 questions**, and you need **15 correct**. [Practise Pennsylvania](/exam/DMVPA)
+
+## What this means for your practice
+
+- **Aim higher than the pass mark.** If your state needs 80%, practise until you score **90%+** twice in a row
+- **Watch for separate sign sections.** Virginia, Georgia, New York and Illinois all test signs on their own, and in Virginia one wrong sign answer fails part one
+- **Learn the numbers.** Most lost marks are on distances, speeds and **BAC limits** (0.08% for adults; much lower for under-21s)
+
+## Practise free
+
+Every state page on Mock Night has timed mock tests with that state's real number of questions and pass mark, plus an explanation for every answer. Start with your state above, or try our [20 free DMV practice questions](/blog/dmv-permit-test-practice-questions) and the guide to [road sign shapes and colors](/blog/dmv-road-signs-shapes-colors).`,
+    faq: [
+      ["What is the passing score for the DMV permit test?", "It depends on the state, but most need about 70\u201380%. Texas needs 70%, Ohio 75%, and Florida 80% (40 of 50)."],
+      ["Which state has the hardest permit test?", "Virginia is one of the strictest: you must answer all 10 road sign questions correctly before your general knowledge answers are scored."],
+      ["Can I retake the permit test if I fail?", "Yes, in every state, but waiting periods and attempt limits vary. Check your state DMV's rules before you book."],
+    ],
+  },
+  {
     slug: "nclex-rn-guide",
     title: "NCLEX-RN 2026: how many questions, how it's scored, and how to practise",
     description: "The NCLEX-RN explained for the 2026 test plan: 85–150 questions in 5 hours, adaptive testing, the three pass/fail rules, NGN case studies, the eight content areas and a study plan.",
