@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ExamTry } from "@/components/exam-try";
 import type { Metadata } from "next";
+import { ALL_ACCESS_PRICE } from "@/lib/pricing";
 
 export const metadata: Metadata = {
   title: "Life in the UK Test practice — 24-question mock tests | Mock Night",
@@ -40,7 +41,7 @@ export default async function LifeInTheUK() {
 
       <div className="card" style={{ marginTop: 12 }}>
         <b>Free:</b> 10 daily questions + 1 full practice test a week.<br />
-        <b>Full access — $9.99 for 90 days:</b> 20 daily questions + unlimited practice tests.
+        <b>All-Access — {ALL_ACCESS_PRICE}:</b> 20 daily questions + unlimited practice tests.
       </div>
 
       <section className="faq" style={{ marginTop: 24 }}>

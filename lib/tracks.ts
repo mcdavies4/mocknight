@@ -1,3 +1,4 @@
+import { ALL_ACCESS_PLANS } from "./pricing";
 // A "track" is anything a learner prepares for: an exam, a test, a work course.
 // Add a track here + its questions (subject code) and it works across bot, web, drills and mocks.
 import { STATES } from "./subjects";
@@ -1624,6 +1625,9 @@ export const TRACKS: Record<TrackCode, Track> = {
     audience: "a global student preparing for the College Board Digital SAT, with original practice questions rather than copied official test items",
   },
 };
+
+// One cheap pass for everything: every paid track offers the All-Access plans (free tracks stay free).
+for (const t of Object.values(TRACKS)) if (t.plans.length) t.plans = [...ALL_ACCESS_PLANS];
 
 export const TRACK_LIST = Object.values(TRACKS);
 export const TECH_TRACK_CODES = [

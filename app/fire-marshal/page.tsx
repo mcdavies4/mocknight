@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { ALL_ACCESS_PRICE } from "@/lib/pricing";
 
 export const metadata: Metadata = {
   title: "Online Fire Marshal / Fire Warden training with certificate | Mock Night",
@@ -49,7 +50,7 @@ export default function FireMarshal() {
       <div className="grid2" style={{ marginTop: 12 }}>
         <div className="card">
           <h3 style={{ marginTop: 0 }}>For individuals</h3>
-          <p><b>$18.99</b> — full course, assessment and 12-month certificate.</p>
+          <p><b>{ALL_ACCESS_PRICE}</b> — full course, assessment and certificate, plus every other exam on Mock Night.</p>
           <Link className="btn block" href="/app?track=FIRE">Get started</Link>
         </div>
         <div className="card">

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ExamTry } from "@/components/exam-try";
 import type { Metadata } from "next";
+import { ALL_ACCESS_PRICE } from "@/lib/pricing";
 
 export const metadata: Metadata = {
   title: "PLAB 1 practice questions & 180-question mocks | Mock Night",
@@ -12,7 +13,7 @@ const FAQ: [string, string][] = [
   ["How close is it to the real PLAB 1?", "The real exam is 180 single-best-answer questions with five options in 3 hours, with no negative marking. Our full mock uses exactly that format and timing, plus 90-question and 30-question papers for shorter sessions."],
   ["What does it cover?", "Medicine, surgery, paediatrics, obstetrics and gynaecology, psychiatry, emergencies, prescribing, ethics and law (GMC guidance) and calculations like CURB-65, anion gap and paediatric fluids — written to UK practice (NICE, BNF)."],
   ["Are these real PLAB questions or recalls?", "No. Every question is written independently for practice. Use them alongside NICE CKS, the BNF and GMC Good Medical Practice."],
-  ["What does it cost?", "Free for 14 days. Then $29.99 for 90 days by card, or 1,550 Telegram Stars inside the bot."],
+  ["What does it cost?", `Free for 14 days, then 10 free questions a day. Full access to every exam is ${ALL_ACCESS_PRICE} by card, or Telegram Stars inside the bot.`],
 ];
 
 export const revalidate = 86400;

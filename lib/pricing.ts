@@ -15,7 +15,13 @@ export interface Plan {
 
 // Stars prices: learners buy Stars in Telegram at roughly $0.02 each (app store pricing), so 50 Stars ≈ $1 to them.
 // You receive about $0.013 per Star, i.e. roughly 65% of the card price after Apple/Google's cut.
+/** The one paid offer: All-Access covers every exam (access is stored per learner, not per exam). */
+export const ALL_ACCESS_PLANS = ["all_month", "all_year"] as const;
+
 export const PLANS: Record<string, Plan> = {
+  all_month: { code: "all_month", label: "All-Access — every exam, 30 days", amount: 2_99, currency: "USD", days: 30, provider: "stripe", stars: 150 },
+  all_year: { code: "all_year", label: "All-Access — every exam, 12 months", amount: 14_99, currency: "USD", days: 365, provider: "stripe", stars: 750 },
+  // Older per-exam plans: no longer offered, kept so past payments still resolve.
   student_month: { code: "student_month", label: "Premium — 30 days", amount: 1_99, currency: "USD", days: 30, provider: "stripe", stars: 50 },
   student_season: { code: "student_season", label: "Premium — till exam (120 days)", amount: 3_99, currency: "USD", days: 120, provider: "stripe", stars: 150 },
   luk_pass: { code: "luk_pass", label: "Life in the UK — full access, 90 days", amount: 9_99, currency: "USD", days: 90, provider: "stripe", stars: 500 },
@@ -227,3 +233,6 @@ export function money(amount: number, currency: Currency = "NGN") {
 }
 /** @deprecated use money() */
 export const naira = (kobo: number) => money(kobo, "NGN");
+
+/** Short price line for page copy, e.g. "$2.99 a month or $14.99 a year". */
+export const ALL_ACCESS_PRICE = `${money(PLANS.all_month.amount, "USD")} a month or ${money(PLANS.all_year.amount, "USD")} a year`;

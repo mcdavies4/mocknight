@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ExamTry } from "@/components/exam-try";
 import type { Metadata } from "next";
+import { ALL_ACCESS_PRICE } from "@/lib/pricing";
 
 export const metadata: Metadata = {
   title: "NMC CBT practice tests — Part A numeracy & Part B clinical | Mock Night",
@@ -40,7 +41,7 @@ export default async function NmcCbt() {
 
       <div className="card" style={{ marginTop: 12 }}>
         <b>Free:</b> 10 daily questions + 1 practice test a week.<br />
-        <b>Full access — $24.99 for 90 days:</b> 20 daily questions, unlimited Part A and Part B tests, and 40 AI explanations a day.
+        <b>All-Access — {ALL_ACCESS_PRICE}:</b> 20 daily questions, unlimited Part A and Part B tests, and 40 AI explanations a day.
       </div>
 
       <section className="faq" style={{ marginTop: 24 }}>

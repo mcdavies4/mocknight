@@ -1,5 +1,5 @@
 // What new users see: the bot's profile text (before tapping Start) and the welcome message (after).
-import { FREE_DAILY_QUESTIONS, PREMIUM_DAILY_QUESTIONS, TRIAL_DAYS } from "./pricing";
+import { FREE_DAILY_QUESTIONS, PREMIUM_DAILY_QUESTIONS, TRIAL_DAYS, ALL_ACCESS_PRICE } from "./pricing";
 import { TRACK_LIST } from "./tracks";
 
 const EXAMS = TRACK_LIST.length;
@@ -32,7 +32,7 @@ export function welcomeText() {
     "",
     "*What's free*",
     TRIAL_DAYS ? `🎁 Everything is unlocked for your first ${TRIAL_DAYS} days.` : "",
-    `After that you keep ${FREE_DAILY_QUESTIONS} free questions a day. Premium gives you ${PREMIUM_DAILY_QUESTIONS} a day, unlimited timed tests and more AI help, priced for your country and payable by card, bank transfer or Telegram Stars.`,
+    `After that you keep ${FREE_DAILY_QUESTIONS} free questions a day. Premium gives you ${PREMIUM_DAILY_QUESTIONS} a day, unlimited timed tests and more AI help, with one All-Access pass for every exam (${ALL_ACCESS_PRICE}), payable by card or Telegram Stars.`,
     "",
     "Let's set you up. It takes 30 seconds 👇",
   ].filter((l, i, a) => l !== "" || a[i - 1] !== "").join("\n");
