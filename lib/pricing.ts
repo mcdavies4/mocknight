@@ -207,7 +207,7 @@ export const SEAT_PRICE_KOBO = SEATS.NGN.amount;
 export const SEAT_DAYS = SEATS.NGN.days;
 
 /** Every new account gets full access for this many days after joining (override with TRIAL_DAYS env, 0 = off) */
-export const TRIAL_DAYS = Number(process.env.TRIAL_DAYS ?? 14);
+export const TRIAL_DAYS = Number(process.env.TRIAL_DAYS ?? 7);
 /** Whether the free trial also unlocks paid certificates (Fire Marshal). Off by default. */
 export const TRIAL_INCLUDES_CERTIFICATES = process.env.TRIAL_INCLUDES_CERTIFICATES === "true";
 export const FOUNDER_AI_PER_DAY = 1000;

@@ -27,7 +27,7 @@ export default async function Home() {
           ) : (
             <div className="stat"><b>100%</b><span>answers explained</span></div>
           )}
-          <div className="stat"><b>14 days</b><span>free, everything unlocked</span></div>
+          <div className="stat"><b>7 days</b><span>free, everything unlocked</span></div>
         </section>
       )}
 

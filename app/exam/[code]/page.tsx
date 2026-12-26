@@ -81,7 +81,7 @@ export default async function ExamPage({ params }: { params: Promise<{ code: str
 
       <section style={{ marginTop: 24 }}>
         <h2>Price</h2>
-        <p className="muted">Free for 14 days with everything unlocked. Then:</p>
+        <p className="muted">Free for 7 days with everything unlocked. Then:</p>
         <ul>{plans.map((p) => <li key={p.code}>{p.label}: <b>{money(p.amount, p.currency)}</b>{STARS_ENABLED ? <span className="muted"> or {starsFor(p)} ⭐ Telegram Stars</span> : null}</li>)}</ul>
         <p className="muted small">Covers: {t.subjects.map(subjectName).join(" · ")}</p>
       </section>

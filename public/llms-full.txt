@@ -941,7 +941,7 @@ The real exam is computer-adaptive (85–150 questions) and includes case studie
 Are these real NCLEX questions?
 No. Every question is written independently for practice using US units and US nursing practice. Use them alongside official NCSBN resources and your review course.
 How much is it?
-Free for 14 days. Then $19.99 for 90 days by card, or 1,000 Telegram Stars inside the bot.
+Free for 7 days. Then $19.99 for 90 days by card, or 1,000 Telegram Stars inside the bot.
 Use the web app
 Independent practice resource. NCLEX® and NCLEX-RN® are registered trademarks of the National Council of State Boards of Nursing (NCSBN), which does not endorse this product. A product of The 36th Solutions Ltd.
 
@@ -1003,7 +1003,7 @@ This is online fire safety awareness training aligned with the Regulatory Reform
 📋 Project management certifications
 Pass PRINCE2, Scrum and CAPM with 10 minutes a day.
 Exam-format timed tests, daily questions that keep coming back to your weak spots, and worked answers for every calculation.
-Start free for 14 days
+Start free for 7 days
 👑 PRINCE2® 7 Foundation Principles, practices, processes, roles, tolerances, management products and the PRINCE2 7 changes. 60 questions in 60 minutes.
 🔄 Scrum — PSM I style Accountabilities, events and time-boxes, artifacts and commitments, values and real scenarios from the 2020 Scrum Guide. 80 questions in 60 minutes.
 📊 CAPM-style fundamentals Predictive and agile concepts, earned value, PERT, critical path, contracts, risk and quality. 50-question timed sets.
@@ -1042,7 +1042,7 @@ The national exam is moving online, so we give you the same kind of timed comput
 Are these real past papers?
 No. Questions are written independently for practice, following the Grade 9–12 curriculum. Use your textbooks and the Ministry's model exams too.
 How do I pay?
-Everything is free for 14 days, and daily practice stays free after that. Premium is $2.99 for 30 days or $7.99 until the exam, paid by card — a parent or relative abroad can pay for you too.
+Everything is free for 7 days, and daily practice stays free after that. Premium is $2.99 for 30 days or $7.99 until the exam, paid by card — a parent or relative abroad can pay for you too.
 Use the web app
 Independent practice resource — not affiliated with the Ministry of Education or the Educational Assessment and Examinations Service (EAES). A product of The 36th Solutions Ltd.
 
@@ -1064,7 +1064,7 @@ Medicine, surgery, paediatrics, obstetrics and gynaecology, psychiatry, emergenc
 Are these real PLAB questions or recalls?
 No. Every question is written independently for practice. Use them alongside NICE CKS, the BNF and GMC Good Medical Practice.
 What does it cost?
-Free for 14 days. Then $29.99 for 90 days by card, or 1,550 Telegram Stars inside the bot.
+Free for 7 days. Then $29.99 for 90 days by card, or 1,550 Telegram Stars inside the bot.
 Use the web app
 Independent practice resource — not affiliated with or endorsed by the General Medical Council (GMC). A product of The 36th Solutions Ltd.
 
@@ -1330,7 +1330,7 @@ Not yet. General Awareness covers static GK — polity, history, geography, scie
 Are these previous year papers?
 No. Questions are written independently in the SSC style. Every quant and reasoning question shows the working.
 What does it cost?
-Free for 14 days. Then $2.99 for 90 days or $5.99 for 12 months.
+Free for 7 days. Then $2.99 for 90 days or $5.99 for 12 months.
 Use the web app
 Independent practice resource — not affiliated with the Staff Selection Commission. A product of The 36th Solutions Ltd.
 
@@ -1379,7 +1379,7 @@ The biggest predictor of success is reading the rationale for every question , i
 Practise NCLEX questions
 On Mock Night you can drill NCLEX-RN questions across all eight areas, with a rationale for every answer, and take 85-question timed practice exams. There's an NCLEX-PN track too. Start free on the NCLEX-RN page .
 Get a free practice test Daily questions with explanations and full timed mock tests. Enter your email and we'll send your free access link.
-Send my free test Free for 14 days, no card needed. No password — we email you a sign-in link.
+Send my free test Free for 7 days, no card needed. No password — we email you a sign-in link.
 See what's included →
 Frequently asked questions
 How many questions are on the NCLEX-RN? Between 85 and 150, including 15 unscored pretest questions. You have up to 5 hours.
@@ -1433,7 +1433,7 @@ Week 3: Regions, provinces and capitals, symbols, and your own province. Then ta
 Practise for the test
 On Mock Night you can drill every section of Discover Canada with an explanation for every answer, and sit timed 20-question, 45-minute mocks with the real 15/20 pass mark. Start free on the Canadian citizenship page .
 Get a free practice test Daily questions with explanations and full timed mock tests. Enter your email and we'll send your free access link.
-Send my free test Free for 14 days, no card needed. No password — we email you a sign-in link.
+Send my free test Free for 7 days, no card needed. No password — we email you a sign-in link.
 See what's included →
 Frequently asked questions
 How many questions are on the Canadian citizenship test? 20 multiple-choice or true/false questions, in 45 minutes.
@@ -1483,7 +1483,7 @@ Week 6: Full timed mocks. Aim for 85%+ before you book, because practice scores 
 Practise Security+ questions
 On Mock Night you can drill all five SY0-701 domains with an explanation for every answer, and sit timed practice exams. Start free on the Security+ page .
 Get a free practice test Daily questions with explanations and full timed mock tests. Enter your email and we'll send your free access link.
-Send my free test Free for 14 days, no card needed. No password — we email you a sign-in link.
+Send my free test Free for 7 days, no card needed. No password — we email you a sign-in link.
 See what's included →
 Frequently asked questions
 When does Security+ SY0-701 retire? The English SY0-701 exam retires on 11 June 2027. SY0-801 launched on or around 17 November 2026.
@@ -1594,11 +1594,11 @@ Start free — no card needed
 🍺 Alcohol and safety BAC limits, implied consent, following distance and skids.
 📍 California rules Hands-free law, speed limits, curb colours, under-21 rules and child seats.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 DMV permit test Premium — 30 days : $4.99 or 250 ⭐ Telegram Stars
 Covers: US rules of the road · California driving rules
 Start your free California permit test practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : California DMV ( www.dmv.ca.gov/portal ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with the California DMV. Always study the current official driver handbook. A product of The 36th Solutions Ltd. All official sources
@@ -1614,11 +1614,11 @@ Start free — no card needed
 🍺 Alcohol and safety BAC limits, implied consent, following distance and skids.
 📍 Texas rules Learner license age, zero tolerance, headlights, Move Over and school buses.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 DMV permit test Premium — 30 days : $4.99 or 250 ⭐ Telegram Stars
 Covers: US rules of the road · Texas driving rules
 Start your free Texas permit test practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : State of Texas: driver licences (Texas.gov) ( www.texas.gov/driver-services ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with the Texas Department of Public Safety (DPS). Always study the current official driver handbook. A product of The 36th Solutions Ltd. All official sources
@@ -1634,11 +1634,11 @@ Start free — no card needed
 🍺 Alcohol and safety BAC limits, implied consent, following distance and skids.
 📍 Florida rules TLSAE course, zero tolerance, headlights in rain, Move Over and child seats.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 DMV permit test Premium — 30 days : $4.99 or 250 ⭐ Telegram Stars
 Covers: US rules of the road · Florida driving rules
 Start your free Florida permit test practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : State of Florida official portal (MyFlorida.com) ( www.myflorida.com ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with the Florida Department of Highway Safety and Motor Vehicles (FLHSMV). Always study the current official driver handbook. A product of The 36th Solutions Ltd. All official sources
@@ -1654,11 +1654,11 @@ Start free — no card needed
 🍺 Alcohol and safety BAC limits, implied consent, following distance and skids.
 📍 New York rules NYC speed limit and right on red, zero tolerance and school buses.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 DMV permit test Premium — 30 days : $4.99 or 250 ⭐ Telegram Stars
 Covers: US rules of the road · New York driving rules
 Start your free New York permit test practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : New York State DMV ( dmv.ny.gov ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with the New York DMV. Always study the current official driver handbook. A product of The 36th Solutions Ltd. All official sources
@@ -1674,11 +1674,11 @@ Start free — no card needed
 🍺 Alcohol and safety BAC limits, implied consent, following distance and skids.
 📍 Georgia rules Hands-Free Georgia, zero tolerance, school buses on divided highways and Move Over.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 DMV permit test Premium — 30 days : $4.99 or 250 ⭐ Telegram Stars
 Covers: US rules of the road · Georgia driving rules
 Start your free Georgia permit test practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : Georgia Department of Driver Services ( dds.georgia.gov ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with the Georgia Department of Driver Services (DDS). Always study the current official driver handbook. A product of The 36th Solutions Ltd. All official sources
@@ -1694,11 +1694,11 @@ Start free — no card needed
 🍺 Alcohol and safety BAC limits, implied consent, following distance and skids.
 📍 Virginia rules Hands-free law, reckless driving over 85 mph, teen curfews and passenger limits.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 DMV permit test Premium — 30 days : $4.99 or 250 ⭐ Telegram Stars
 Covers: US rules of the road · Virginia driving rules
 Start your free Virginia permit test practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : Department of Motor Vehicles, Virginia ( www.dmv.virginia.gov ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with Virginia DMV or any government agency. Always study the current official driver manual. A product of The 36th Solutions Ltd. All official sources
@@ -1714,11 +1714,11 @@ Start free — no card needed
 🍺 Alcohol and safety BAC limits, implied consent, following distance and skids.
 📍 North Carolina rules Level 1 permit rules, under-18 phone ban, zero tolerance and school buses.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 DMV permit test Premium — 30 days : $4.99 or 250 ⭐ Telegram Stars
 Covers: US rules of the road · North Carolina driving rules
 Start your free North Carolina permit test practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : North Carolina DMV ( www.ncdot.gov/dmv ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with NC DMV or any government agency. Always study the current official driver manual. A product of The 36th Solutions Ltd. All official sources
@@ -1734,11 +1734,11 @@ Start free — no card needed
 🍺 Alcohol and safety BAC limits, implied consent, following distance and skids.
 📍 Ohio rules TIPIC rules, the distracted driving law, curfews and Move Over.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 DMV permit test Premium — 30 days : $4.99 or 250 ⭐ Telegram Stars
 Covers: US rules of the road · Ohio driving rules
 Start your free Ohio permit test practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : Ohio Bureau of Motor Vehicles ( www.bmv.ohio.gov ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with Ohio BMV or any government agency. Always study the current official driver manual. A product of The 36th Solutions Ltd. All official sources
@@ -1754,11 +1754,11 @@ Start free — no card needed
 🍺 Alcohol and safety BAC limits, implied consent, following distance and skids.
 📍 Illinois rules Zero tolerance, Scott's Law, phone bans and school zones.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 DMV permit test Premium — 30 days : $4.99 or 250 ⭐ Telegram Stars
 Covers: US rules of the road · Illinois driving rules
 Start your free Illinois permit test practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : Illinois Secretary of State: Driver Services ( www.ilsos.gov ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with Illinois SOS or any government agency. Always study the current official driver manual. A product of The 36th Solutions Ltd. All official sources
@@ -1774,11 +1774,11 @@ Start free — no card needed
 🍺 Alcohol and safety BAC limits, implied consent, following distance and skids.
 📍 Pennsylvania rules 65 practice hours, junior licence curfew, Steer Clear and school buses.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 DMV permit test Premium — 30 days : $4.99 or 250 ⭐ Telegram Stars
 Covers: US rules of the road · Pennsylvania driving rules
 Start your free Pennsylvania permit test practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : PennDOT Driver and Vehicle Services ( www.pa.gov/agencies/dmv ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with PennDOT or any government agency. Always study the current official driver manual. A product of The 36th Solutions Ltd. All official sources
@@ -1799,11 +1799,11 @@ Language Arts practice — 30 questions · 45 min
 Social Studies practice — 30 questions · 45 min
 Science practice — 30 questions · 45 min
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 GED Premium — 90 days : $9.99 or 500 ⭐ Telegram Stars
 Covers: Mathematics · English · Social Studies (US) · General Science
 Start your free GED practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with GED Testing Service. GED® is a registered trademark of the American Council on Education. A product of The 36th Solutions Ltd. All official sources
 
@@ -1818,11 +1818,11 @@ Start free — no card needed
 🏛️ Social studies US government, history and economics.
 🔬 Science Life, physical and Earth science.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 HiSET Premium — 90 days : $9.99 or 500 ⭐ Telegram Stars
 Covers: Mathematics · English · Social Studies (US) · General Science
 Start your free HiSET practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. HiSET® is a registered trademark of ETS. Not affiliated with ETS or PSI. A product of The 36th Solutions Ltd. All official sources
 
@@ -1841,11 +1841,11 @@ ACT core practice — 45 questions · 60 min
 Math sectional — 45 questions · 50 min
 Science (optional section) — 40 questions · 40 min
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 ACT Premium — 90 days : $12.99 or 650 ⭐ Telegram Stars
 Covers: English · Mathematics · Verbal reasoning · General Science
 Start your free ACT practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. ACT® is a registered trademark of ACT Education Corp. Not affiliated with ACT. A product of The 36th Solutions Ltd. All official sources
 
@@ -1865,11 +1865,11 @@ Science sectional — 50 questions · 60 min
 Math sectional — 38 questions · 57 min
 English sectional — 37 questions · 37 min
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 ATI TEAS Premium — 60 days : $14.99 or 750 ⭐ Telegram Stars
 Covers: TEAS Science (anatomy & physiology) · Mathematics · English · Verbal reasoning
 Start your free ATI TEAS practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with ATI (Assessment Technologies Institute). ATI TEAS is a trademark of ATI. A product of The 36th Solutions Ltd. All official sources
 
@@ -1888,11 +1888,11 @@ HESI core practice — 60 questions · 75 min
 Anatomy & Physiology — 30 questions · 25 min
 Math — 50 questions · 50 min
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 HESI A2 Premium — 60 days : $14.99 or 750 ⭐ Telegram Stars
 Covers: Mathematics · Verbal reasoning · English · TEAS Science (anatomy & physiology) · Biology · Chemistry
 Start your free HESI A2 practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Your school chooses which sections you take. Not affiliated with Elsevier. HESI is a trademark of Elsevier. A product of The 36th Solutions Ltd. All official sources
 
@@ -1907,11 +1907,11 @@ Start free — no card needed
 🛏️ Safety and mobility Falls, positioning, transfers, gait belts and fire safety.
 🌡️ Vital signs and care Normal ranges, intake and output, personal care and communication.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 CNA Premium — 60 days : $9.99 or 500 ⭐ Telegram Stars
 Covers: Nurse aide skills
 Start your free CNA practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Written-exam practice only. Format and pass marks vary by state; you also need to pass the skills test. Not affiliated with Prometric, Pearson VUE (NNAAP) or any state. A product of The 36th Solutions Ltd. All official sources
 
@@ -1926,11 +1926,11 @@ Start free — no card needed
 ❄️ Special handling Chilled, light-protected and chain-of-custody specimens.
 🛡️ Safety Sharps, bloodborne pathogens and handling complications.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 Phlebotomy Premium — 60 days : $12.99 or 650 ⭐ Telegram Stars
 Covers: Phlebotomy · Medical laboratory science
 Start your free Phlebotomy (NHA CPT) practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with the National Healthcareer Association (NHA). A product of The 36th Solutions Ltd. All official sources
 
@@ -1945,11 +1945,11 @@ Start free — no card needed
 🩸 Phlebotomy Order of draw and specimen handling.
 📋 Office and law HIPAA, SOAP notes, scheduling and scope of practice.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 Medical Assistant (CCMA) Premium — 90 days : $14.99 or 750 ⭐ Telegram Stars
 Covers: Medical assisting · Phlebotomy · Nurse aide skills
 Start your free Medical Assistant (CCMA) practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with the National Healthcareer Association (NHA). A product of The 36th Solutions Ltd. All official sources
 
@@ -1964,11 +1964,11 @@ Start free — no card needed
 🛡️ Safety Tall Man lettering, look-alike/sound-alike drugs and sig codes.
 🧮 Calculations Days' supply, liquid doses, mg/kg doses and concentrations.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 Pharmacy Tech (PTCB) Premium — 90 days : $14.99 or 750 ⭐ Telegram Stars
 Covers: Pharmacy technician · Pharmacy practice (Gulf)
 Start your free Pharmacy Tech (PTCB) practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with the Pharmacy Technician Certification Board (PTCB). A product of The 36th Solutions Ltd. All official sources
 
@@ -1983,11 +1983,11 @@ Start free — no card needed
 📏 Guidelines 7th characters, placeholders, Excludes notes and outpatient rules.
 ⚖️ Compliance Unbundling, upcoding, global periods and E/M levels.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 Medical Coding (CPC) Premium — 90 days : $19.99 or 1000 ⭐ Telegram Stars
 Covers: Medical coding
 Start your free Medical Coding (CPC) practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with AAPC. CPT® is a registered trademark of the American Medical Association. A product of The 36th Solutions Ltd. All official sources
 
@@ -2002,11 +2002,11 @@ Start free — no card needed
 🧮 Dosage calculations Tablets, liquids and IV rates.
 🧠 Clinical judgement Questions that build NCLEX-style reasoning.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 NCLEX-PN Premium — 90 days : $19.99 or 1000 ⭐ Telegram Stars
 Covers: NCLEX-RN · Numeracy (Part A)
 Start your free NCLEX-PN practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with the NCSBN. NCLEX® is a registered trademark of the NCSBN. A product of The 36th Solutions Ltd. All official sources
 
@@ -2021,11 +2021,11 @@ Start free — no card needed
 💊 Pharmacology Mechanisms, antidotes and key side effects.
 🫀 Physiology and pathology Renal, cardiac and respiratory physiology and classic pathology.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 USMLE Step 1 Premium — 90 days : $29.99 or 1500 ⭐ Telegram Stars
 Covers: USMLE basic sciences
 Start your free USMLE Step 1 practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with the NBME, FSMB or ECFMG. USMLE® is a registered trademark of the FSMB and NBME. A product of The 36th Solutions Ltd. All official sources
 
@@ -2040,11 +2040,11 @@ Start free — no card needed
 📦 Receiving and storage Shellstock tags, FIFO and fridge order.
 🧼 Cleaning and HACCP Three-compartment sinks, IPM and HACCP principles.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 ServSafe Manager Premium — 30 days : $9.99 or 500 ⭐ Telegram Stars
 Covers: ServSafe food safety
 Start your free ServSafe Manager practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with the National Restaurant Association. ServSafe® is a registered trademark of the NRA Solutions. A product of The 36th Solutions Ltd. All official sources
 
@@ -2059,11 +2059,11 @@ Start free — no card needed
 ❄️ Type I and II Small appliances and high-pressure systems.
 🏭 Type III Low-pressure chillers and purge units.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 EPA 608 Premium — 30 days : $9.99 or 500 ⭐ Telegram Stars
 Covers: EPA 608 refrigerants
 Start your free EPA 608 practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : U.S. EPA: Section 608 ( www.epa.gov/section608 ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with the US Environmental Protection Agency or any certifying organisation. A product of The 36th Solutions Ltd. All official sources
@@ -2079,11 +2079,11 @@ Start free — no card needed
 📝 Contracts and law Statute of Frauds, deeds, RESPA and zoning.
 🧮 Math Commission splits, points, LTV and cap rates.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 Real Estate Licence Premium — 90 days : $14.99 or 750 ⭐ Telegram Stars
 Covers: Real estate
 Start your free Real Estate Licence practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Your state adds its own law section. Not affiliated with any state real estate commission or testing provider. A product of The 36th Solutions Ltd. All official sources
 
@@ -2098,11 +2098,11 @@ Start free — no card needed
 👴 Medicare and more Medicare parts, disability income, long-term care and annuities.
 ⚖️ Ethics Twisting, rebating and replacement.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 Life & Health Insurance Premium — 60 days : $12.99 or 650 ⭐ Telegram Stars
 Covers: Life and health insurance
 Start your free Life & Health Insurance practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Your state adds its own law section. Not affiliated with any state insurance department or testing provider. A product of The 36th Solutions Ltd. All official sources
 
@@ -2117,11 +2117,11 @@ Start free — no card needed
 💵 Trading and accounts Margin, Regulation T and bond yields.
 🛡️ Compliance AML, CTRs, insider trading, churning and Reg BI.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 SIE Premium — 90 days : $14.99 or 750 ⭐ Telegram Stars
 Covers: Securities (SIE)
 Start your free SIE practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with FINRA. A product of The 36th Solutions Ltd. All official sources
 
@@ -2136,11 +2136,11 @@ Start free — no card needed
 🔢 Mathematics Number, algebra, geometry and data.
 ⏱️ Timed practice Build speed for each test.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 Praxis Core Premium — 90 days : $12.99 or 650 ⭐ Telegram Stars
 Covers: Verbal reasoning · English · Mathematics
 Start your free Praxis Core practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Praxis® is a registered trademark of ETS. Not affiliated with ETS. A product of The 36th Solutions Ltd. All official sources
 
@@ -2159,11 +2159,11 @@ AFQT practice (math and verbal) — 50 questions · 60 min
 Mechanical and electronics — 40 questions · 40 min
 General Science — 25 questions · 20 min
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 ASVAB Premium — 90 days : $9.99 or 500 ⭐ Telegram Stars
 Covers: Mathematics · English · General Science · Mechanical Comprehension · Electronics Information
 Start your free ASVAB practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : Official ASVAB (U.S. Department of Defense) ( www.officialasvab.com ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with the US Department of Defense or any military branch. A product of The 36th Solutions Ltd. All official sources
@@ -2179,11 +2179,11 @@ Start free — no card needed
 ↔️ Space management Following distance rules with worked examples.
 🚨 Emergencies Skids, brake failure, warning triangles and rail crossings.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 CDL Premium — 60 days : $9.99 or 500 ⭐ Telegram Stars
 Covers: CDL general knowledge
 Start your free CDL practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : Federal Motor Carrier Safety Administration ( www.fmcsa.dot.gov ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with the FMCSA or any state DMV. Always study your state's CDL manual. A product of The 36th Solutions Ltd. All official sources
@@ -2199,11 +2199,11 @@ Start free — no card needed
 🗽 Symbols & geography The flag, the anthem, holidays, rivers and oceans.
 ⏱️ Practice interviews 20-question timed tests with instant feedback.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 US Citizenship Test — 90 days : $9.99 or 500 ⭐ Telegram Stars
 Covers: US civics
 Start your free US Citizenship practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : U.S. Citizenship and Immigration Services ( www.uscis.gov/citizenship ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with U.S. Citizenship and Immigration Services (USCIS). Answers about your own state's officials must be checked locally. A product of The 36th Solutions Ltd. All official sources
@@ -2223,12 +2223,12 @@ General Studies Paper I — 102 questions · 2 hours · +2 / −0.66
 CSAT (Paper II) — 81 questions · 2 hours · qualifying at 33%
 Polity sectional — 30 questions · 35 min
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 UPSC Prelims Premium — 90 days : $3.49 or 150 ⭐ Telegram Stars
 UPSC Prelims Premium — 12 months : $6.99 or 350 ⭐ Telegram Stars
 Covers: Indian Polity · History · Geography · Indian Economy · Environment & Ecology · General awareness · Aptitude & reasoning · Quantitative aptitude · English
 Start your free UPSC Prelims practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : Union Public Service Commission ( upsc.gov.in ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with the Union Public Service Commission. A product of The 36th Solutions Ltd. All official sources
@@ -2244,11 +2244,11 @@ Start free — no card needed
 🔤 English Grammar, vocabulary and comprehension.
 ➖ Negative marking +1 correct, −0.25 wrong, like the real exam.
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 Bank PO Premium — 90 days : $2.99 or 125 ⭐ Telegram Stars
 Covers: Aptitude & reasoning · Quantitative aptitude · English
 Start your free Bank PO practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : Institute of Banking Personnel Selection ( www.ibps.in ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with IBPS or SBI. A product of The 36th Solutions Ltd. All official sources
@@ -2268,12 +2268,12 @@ CBT-1 full mock — 99 questions · 90 min · +1 / −⅓
 Mathematics sectional — 30 questions · 25 min
 General Awareness sectional — 40 questions · 25 min
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 Railways Premium — 90 days : $2.99 or 125 ⭐ Telegram Stars
 Railways Premium — 12 months : $5.99 or 300 ⭐ Telegram Stars
 Covers: General awareness · Quantitative aptitude · Aptitude & reasoning
 Start your free Railways (RRB) practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : Indian Railways ( indianrailways.gov.in ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with Indian Railways or any Railway Recruitment Board. A product of The 36th Solutions Ltd. All official sources
@@ -2292,12 +2292,12 @@ Practice tests
 CTET mixed mock — 90 questions · 90 min · no negative marking
 Child Development & Pedagogy — 30 questions · 30 min
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 CTET Premium — 90 days : $2.99 or 125 ⭐ Telegram Stars
 CTET Premium — 12 months : $5.99 or 300 ⭐ Telegram Stars
 Covers: Child Development & Pedagogy · English · Quantitative aptitude
 Start your free CTET practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Official source : Central Board of Secondary Education: CTET ( ctet.nic.in ) . Always check dates, fees and rules there before you book.
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with CBSE or any state TET board. A product of The 36th Solutions Ltd. All official sources
@@ -2317,11 +2317,11 @@ CAT-style full mock — 66 questions · 2 hours · +3 / −1
 Quantitative Ability sectional — 22 questions · 40 min
 Logical Reasoning sectional — 22 questions · 40 min
 Price
-Free for 14 days with everything unlocked. Then:
+Free for 7 days with everything unlocked. Then:
 CAT Premium — 90 days : $3.99 or 175 ⭐ Telegram Stars
 CAT Premium — 12 months : $7.99 or 400 ⭐ Telegram Stars
 Covers: English · Aptitude & reasoning · Quantitative aptitude
 Start your free CAT practice Get daily questions, full timed tests and your readiness score. Enter your email and we'll send your access link.
-Start free Free for 14 days, no card needed. No password — we email you a sign-in link.
+Start free Free for 7 days, no card needed. No password — we email you a sign-in link.
 Use the web app Free practice questions
 Mock Night is not a government app and isn't affiliated with, endorsed by or acting for any government, exam board or regulator. Independent practice resource with original questions. Not affiliated with the IIMs or the CAT conducting body. A product of The 36th Solutions Ltd. All official sources

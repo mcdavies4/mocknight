@@ -31,7 +31,7 @@ export function EmailStart({ track, title, text, button = "Send my free access l
         </form>
       )}
       {err ? <p className="small" style={{ color: "var(--bad)", marginBottom: 0 }}>{err}</p> : null}
-      {state !== "sent" ? <p className="muted small" style={{ margin: "8px 0 0" }}>Free for 14 days, no card needed. No password — we email you a sign-in link.</p> : null}
+      {state !== "sent" ? <p className="muted small" style={{ margin: "8px 0 0" }}>Free for 7 days, no card needed. No password — we email you a sign-in link.</p> : null}
     </div>
   );
 }

@@ -12,7 +12,7 @@ const FAQ: [string, string][] = [
   ["What's in the Tier 1 mock?", "25 questions each from General Intelligence & Reasoning, General Awareness, Quantitative Aptitude and English — 100 questions in 60 minutes, marked +2 for correct and −0.5 for wrong, like the real exam."],
   ["Does it cover current affairs?", "Not yet. General Awareness covers static GK — polity, history, geography, science, economy and culture."],
   ["Are these previous year papers?", "No. Questions are written independently in the SSC style. Every quant and reasoning question shows the working."],
-  ["What does it cost?", `Free for 14 days, then 10 free questions a day. Full access to every exam is ${ALL_ACCESS_PRICE}.`],
+  ["What does it cost?", `Free for 7 days, then 10 free questions a day. Full access to every exam is ${ALL_ACCESS_PRICE}.`],
 ];
 
 export default function Ssc() {

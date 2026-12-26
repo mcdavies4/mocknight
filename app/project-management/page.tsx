@@ -27,7 +27,7 @@ export default async function ProjectManagement() {
         <div className="muted small">📋 Project management certifications</div>
         <h1>Pass PRINCE2, Scrum and CAPM with 10 minutes a day.</h1>
         <p className="muted">Exam-format timed tests, daily questions that keep coming back to your weak spots, and worked answers for every calculation.</p>
-        <Link className="btn" href="/app?track=PM">Start free for 14 days</Link>
+        <Link className="btn" href="/app?track=PM">Start free for 7 days</Link>
       </section>
 
       <ExamTry code="PM" />

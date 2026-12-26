@@ -3,7 +3,7 @@
 create table if not exists admin_digests (digest_date date primary key, sent_at timestamptz not null default now());
 alter table admin_digests enable row level security;
 
-create or replace function admin_stats(p_trial_days int default 14)
+create or replace function admin_stats(p_trial_days int default 7)
 returns jsonb language sql stable security definer set search_path = public as $$
   with
   t as (select date_trunc('day', now() at time zone 'Europe/London') at time zone 'Europe/London' as today),

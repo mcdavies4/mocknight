@@ -13,7 +13,7 @@ const FAQ: [string, string][] = [
   ["What does it cover?", "All eight NCLEX client-needs areas: management of care, safety and infection control, health promotion, psychosocial integrity, basic care, pharmacology, reduction of risk potential and physiological adaptation — plus dosage, IV rate and weight-based calculations with the working shown."],
   ["Is it like the real NCLEX?", "The real exam is computer-adaptive (85–150 questions) and includes case studies and select-all-that-apply items. Our practice tests use single-best-answer questions in a timed 85-question format to build the clinical judgement and speed you need."],
   ["Are these real NCLEX questions?", "No. Every question is written independently for practice using US units and US nursing practice. Use them alongside official NCSBN resources and your review course."],
-  ["How much is it?", `Free for 14 days, then 10 free questions a day. Full access to every exam is ${ALL_ACCESS_PRICE} by card, or Telegram Stars inside the bot.`],
+  ["How much is it?", `Free for 7 days, then 10 free questions a day. Full access to every exam is ${ALL_ACCESS_PRICE} by card, or Telegram Stars inside the bot.`],
 ];
 
 export const revalidate = 86400;
